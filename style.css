@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("score.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  height: 100vh;
+}
+
+.nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+nav {
+    background-color: rgba(0, 255, 255, 0.3); 
+    width: 700px;         
+    margin: 20px auto;    
+    border-radius: 10px;
+    padding: 10px 0;
+    border: 3px solid black; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+    text-align: center;    
+}
+
+
+.nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  list-style: none;
+  padding: 10px 0;
+  font-weight: 700;
+  font-size: 30px;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  letter-spacing: 2px;
+  word-spacing: 10px;
+}
+main {
+  background-color: wheat;
+  width: 700px;
+  height: 500px;
+  margin-left: 30%;
+  margin-top: 20px;
+  border-radius: 40px;
+
+  border: 5px solid blue;
+}
+main h3 {
+  text-align: center;
+  margin-top: 5px;
+}
+
+.input {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px 30px;
+  margin-top: 20px;
+}
+
+.input label {
+  font-weight: bold;
+  margin-right: 10px;
+  margin-left: 20px;
+}
+
+.input input {
+  padding: 5px;
+  width: 150px;
+  height: 80px;
+  border-radius: 20px;
+  font-size: 40px;
+  text-align: center;
+  color: rgb(223, 14, 70);
+  font-weight: 900;
+}
+.button {
+  margin-top: 40px;
+  margin-left: 10px;
+  margin-right: 10px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+.button .btn {
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.win {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 30px;
+  color: brown;
+}
